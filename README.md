@@ -1,1 +1,1 @@
-# dungeon-escape
+DungeonEscape (browser demo via noVNC)

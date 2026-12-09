@@ -1,0 +1,5 @@
+services:
+  - type: web
+    name: dungeon-escape
+    runtime: docker
+    plan: free
